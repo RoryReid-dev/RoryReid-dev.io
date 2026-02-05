@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="BLACK CRUSADE Coffee blends — bold, high-caffeine coffee for clean energy and focus." />
+    <meta name="author" content="BLACK CRUSADE Coffee" />
+    <title>Coffee Blends | BLACK CRUSADE Coffee</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+    <!-- Google fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i" rel="stylesheet" />
+
+    <!-- Core theme CSS (includes Bootstrap) -->
+    <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+        /* Image height scaling and opacity */
+        .product-img-scale {
+            max-height: 75vh; /* 75% of viewport height */
+            width: auto;      /* maintain aspect ratio */
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+        .product-img-scale:hover {
+            opacity: 1;
+        }
+
+        /* Flex layout: side-by-side on large, stacked on small */
+        .product-item {
+            display: flex;
+            flex-direction: column; /* default stacked */
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+        @media (min-width: 992px) {
+            .product-item {
+                flex-direction: row; /* side-by-side on lg+ screens */
+            }
+            .product-item-title {
+                flex: 1;
+            }
+            .product-item-description {
+                flex: 1;
+            }
+            .product-item-img {
+                margin-right: 2rem;
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="site-heading text-center text-faded d-none d-lg-block">
+            <span class="site-heading-upper text-primary mb-3">A Crusade Against Fake Energy</span>
+            <span class="site-heading-lower">BLACK CRUSADE Coffee</span>
+        </h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-lg-4" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand text-uppercase fw-bold d-lg-none" href="index.html">BLACK CRUSADE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item px-lg-4"><a class="nav-link text-uppercase" href="index.html">Home</a></li>
+                    <li class="nav-item px-lg-4"><a class="nav-link text-uppercase" href="about.html">About</a></li>
+                    <li class="nav-item px-lg-4"><a class="nav-link text-uppercase" href="products.html">Coffee</a></li>
+                    <li class="nav-item px-lg-4"><a class="nav-link text-uppercase" href="store.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Coffee Blends Section -->
+    <section class="page-section">
+        <div class="container">
+
+            <!-- Product 1: Heavy Bolt Blend -->
+            <div class="product-item">
+                <img class="product-item-img img-fluid rounded mb-3 mb-lg-0 product-img-scale"
+                     src="assets/img/products-01.jpg" alt="Heavy Bolt high-caffeine coffee blend" />
+                <div class="product-item-title d-flex flex-column justify-content-center">
+                    <div class="bg-faded p-5 rounded mb-3">
+                        <h2 class="section-heading mb-0">
+                            <span class="section-heading-upper">Naturally High Caffeine</span>
+                            <span class="section-heading-lower">Heavy Bolt Blend</span>
+                        </h2>
+                    </div>
+                    <div class="product-item-description bg-faded p-5 rounded">
+                        <p>
+                            Heavy Bolt is built for impact. This blend features beans selected for
+                            naturally high caffeine content and roasted to deliver an aggressive,
+                            no-nonsense cup. Strong body, dark chocolate bitterness, and zero crash —
+                            ideal for early mornings, long shifts, and hard training sessions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Valhalla Blend -->
+            <div class="product-item">
+                <img class="product-item-img img-fluid rounded mb-3 mb-lg-0 product-img-scale"
+                     src="assets/img/products-02.jpg" alt="Valhalla bold dark roast coffee blend" />
+                <div class="product-item-title d-flex flex-column justify-content-center">
+                    <div class="bg-faded p-5 rounded mb-3">
+                        <h2 class="section-heading mb-0">
+                            <span class="section-heading-upper">Bold & Unforgiving</span>
+                            <span class="section-heading-lower">Valhalla Blend</span>
+                        </h2>
+                    </div>
+                    <div class="product-item-description bg-faded p-5 rounded">
+                        <p>
+                            Valhalla is our darkest and most intense roast. Built from high-altitude
+                            single-origin beans, this blend delivers deep roasted flavours, low acidity,
+                            and a heavy mouthfeel. Designed for those who prefer their coffee brutal,
+                            focused, and uncompromising.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Papa’s Cauldron -->
+            <div class="product-item">
+                <img class="product-item-img img-fluid rounded mb-3 mb-lg-0 product-img-scale"
+                     src="assets/img/products-03.jpg" alt="Papa’s Cauldron single-origin coffee blend" />
+                <div class="product-item-title d-flex flex-column justify-content-center">
+                    <div class="bg-faded p-5 rounded mb-3">
+                        <h2 class="section-heading mb-0">
+                            <span class="section-heading-upper">Single-Origin Power</span>
+                            <span class="section-heading-lower">Papa’s Cauldron</span>
+                        </h2>
+                    </div>
+                    <div class="product-item-description bg-faded p-5 rounded">
+                        <p>
+                            Papa’s Cauldron is a rotating single-origin release showcasing beans
+                            known for natural strength and complex flavour. Expect earthy notes,
+                            spice, and a clean caffeine lift. Each batch is traceable, transparent,
+                            and roasted to highlight the origin’s raw character.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-faded text-center py-5">
+        <div class="container">
+            <p class="m-0 small">Copyright &copy; BLACK CRUSADE Coffee 2026</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap core JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core theme JS -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>
